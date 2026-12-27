@@ -1,20 +1,29 @@
 # Andrea Collado · Inteligencia Artificial y Big Data
 
-Busco oportunidades en un equipo de **Data Science o Machine Learning** donde pueda trabajar con Python y SQL. Me interesan especialmente la predicción de series temporales, la visión artificial y el análisis de datos con Spark, R y bases de datos NoSQL.
+Soy Andrea Collado, formada en **Inteligencia Artificial y Big Data** en IMF, con especial interés en Machine Learning, análisis de datos y desarrollo de aplicaciones inteligentes.
 
-En mis proyectos del **Máster en Inteligencia Artificial y Big Data de IMF** muestro cómo comparo modelos, compruebo los resultados y explico sus límites.
+Trabajo con Python, SQL, TensorFlow, PySpark y React. Me gusta transformar problemas reales en soluciones tecnológicas y evaluar sus resultados mediante datos.
 
-Actualmente desarrollo un proyecto personal de software, aplicando mis conocimientos tecnológicos a la creación de una solución propia.
+Actualmente busco oportunidades profesionales como **Data Scientist, Data Analyst o Machine Learning Engineer Junior**.
 
-## Proyectos destacados
+## Tecnologías
 
-### [NutriSmart AI · Planificador interactivo de menús](https://github.com/andrea-collado-00/nutrismart-ai)
+| Área | Herramientas |
+| --- | --- |
+| **Lenguajes** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="23" height="23" alt="" />&nbsp;Python &nbsp; · &nbsp; SQL &nbsp; · &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/r/r-original.svg" width="23" height="23" alt="" />&nbsp;R &nbsp; · &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="23" height="23" alt="" />&nbsp;TypeScript |
+| **Inteligencia artificial** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tensorflow/tensorflow-original.svg" width="23" height="23" alt="" />&nbsp;TensorFlow &nbsp; · &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/keras/keras-original.svg" width="23" height="23" alt="" />&nbsp;Keras &nbsp; · &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" width="23" height="23" alt="" />&nbsp;scikit-learn |
+| **Big Data y bases de datos** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apachespark/apachespark-original.svg" width="23" height="23" alt="" />&nbsp;PySpark &nbsp; · &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" width="23" height="23" alt="" />&nbsp;MongoDB &nbsp; · &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/neo4j/neo4j-original.svg" width="23" height="23" alt="" />&nbsp;Neo4j |
+| **Desarrollo** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="23" height="23" alt="" />&nbsp;React &nbsp; · &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="23" height="23" alt="" />&nbsp;Git &nbsp; · &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/github/github-original.svg" width="23" height="23" alt="" />&nbsp;GitHub |
 
-Diseñé una demo que permite comparar diez platos ficticios y ver cómo cambian el menú, los nutrientes y la lista de compra. El recomendador local combina tres criterios con pesos visibles y funciona sin conexión, sin cuentas ni servicios de IA generativa.
+## Proyecto destacado · NutriSmart AI
 
-[Ver captura](https://github.com/andrea-collado-00/nutrismart-ai/blob/main/preview.png) · [Descargar la demo HTML](https://github.com/andrea-collado-00/nutrismart-ai/raw/refs/heads/main/demo/NutriSmart.html)
+[**Probar la demo interactiva**](https://andrea-collado-00.github.io/nutrismart-ai/) · [Ver código y pruebas](https://github.com/andrea-collado-00/nutrismart-ai) · [Descargar para usar sin conexión](https://github.com/andrea-collado-00/nutrismart-ai/raw/refs/heads/main/demo/NutriSmart.html)
 
-`React` · `TypeScript` · `Recomendaciones explicables`
+[![Panel de NutriSmart AI con el menú del día, el resumen nutricional y las opciones de comparación](https://raw.githubusercontent.com/andrea-collado-00/nutrismart-ai/main/preview.png)](https://andrea-collado-00.github.io/nutrismart-ai/)
+
+¿Qué cambia si tienes poco tiempo para cocinar? En esta demo puedes elegir entre diez platos ficticios, comparar alternativas y ver cómo se actualizan los nutrientes y la lista de compra.
+
+Desarrollé el planificador con **React y TypeScript**. El recomendador pondera energía, proteína y tiempo de preparación mediante reglas explicables. Funciona en el navegador sin cuentas ni servicios de IA generativa.
 
 ## Proyectos del máster
 
@@ -57,3 +66,5 @@ Reconstruí una práctica de sensores con cinco lecturas ficticias. Tras corregi
 ## Cómo explorar el código
 
 Para empezar sin descargar datos, el ejemplo de **PySpark** genera sus propias tablas y el de **SARIMA** incluye una simulación. También puedes ejecutar el análisis de Milán en R con datos simulados. Cada proyecto incluye código, instrucciones y una demostración visual.
+
+<sub>Iconos de [Devicon](https://github.com/devicons/devicon).</sub>
