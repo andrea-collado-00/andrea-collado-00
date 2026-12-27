@@ -2,11 +2,21 @@
 
 Busco oportunidades en un equipo de **Data Science o Machine Learning** donde pueda trabajar con Python y SQL. Me interesan especialmente la predicción de series temporales, la visión artificial y el análisis de datos con Spark, R y bases de datos NoSQL.
 
-En estos proyectos del **Máster en Inteligencia Artificial y Big Data de IMF** muestro cómo comparo modelos, compruebo los resultados y explico sus límites.
+En mis proyectos del **Máster en Inteligencia Artificial y Big Data de IMF** muestro cómo comparo modelos, compruebo los resultados y explico sus límites.
 
 Actualmente desarrollo un proyecto personal de software, aplicando mis conocimientos tecnológicos a la creación de una solución propia.
 
 ## Proyectos destacados
+
+### [NutriSmart AI · Planificador interactivo de menús](https://github.com/andrea-collado-00/nutrismart-ai)
+
+Diseñé una demo que permite comparar diez platos ficticios y ver cómo cambian el menú, los nutrientes y la lista de compra. El recomendador local combina tres criterios con pesos visibles y funciona sin conexión, sin cuentas ni servicios de IA generativa.
+
+[Ver captura](https://github.com/andrea-collado-00/nutrismart-ai/blob/main/preview.png) · [Descargar la demo HTML](https://github.com/andrea-collado-00/nutrismart-ai/raw/refs/heads/main/demo/NutriSmart.html)
+
+`React` · `TypeScript` · `Recomendaciones explicables`
+
+## Proyectos del máster
 
 ### [Predicción de producción eléctrica](https://github.com/andrea-collado-00/sarima-energy-forecasting)
 
@@ -46,4 +56,4 @@ Reconstruí una práctica de sensores con cinco lecturas ficticias. Tras corregi
 
 ## Cómo explorar el código
 
-Para empezar sin descargar datos, el ejemplo de **PySpark** genera sus propias tablas y el de **SARIMA** incluye una simulación. También puedes ejecutar el análisis de Milán en R con datos simulados. Cada proyecto incluye código, instrucciones y un gráfico de resultados.
+Para empezar sin descargar datos, el ejemplo de **PySpark** genera sus propias tablas y el de **SARIMA** incluye una simulación. También puedes ejecutar el análisis de Milán en R con datos simulados. Cada proyecto incluye código, instrucciones y una demostración visual.
