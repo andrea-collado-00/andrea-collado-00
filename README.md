@@ -4,6 +4,8 @@ Busco oportunidades en un equipo de **Data Science o Machine Learning** donde pu
 
 En estos proyectos del **Máster en Inteligencia Artificial y Big Data de IMF** muestro cómo comparo modelos, compruebo los resultados y explico sus límites.
 
+Actualmente desarrollo un proyecto personal de software, aplicando mis conocimientos tecnológicos a la creación de una solución propia.
+
 ## Proyectos destacados
 
 ### [Predicción de producción eléctrica](https://github.com/andrea-collado-00/sarima-energy-forecasting)
